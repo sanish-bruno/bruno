@@ -3,7 +3,6 @@ import { rgba } from 'polished';
 
 const StyledWrapper = styled.div`
   position: relative;
-  display: flex;
   background: ${(props) => props.theme.background.base};
   color: ${(props) => props.theme.text};
   border: 1px solid ${(props) => props.theme.border.border2};
@@ -16,15 +15,7 @@ const StyledWrapper = styled.div`
   box-shadow: ${(props) => props.theme.shadow.lg};
   transition: all 0.3s ease;
 
-  .toast-accent {
-    width: 4px;
-    flex-shrink: 0;
-    border-radius: ${(props) => props.theme.border.radius.md} 0 0 ${(props) => props.theme.border.radius.md};
-    background: ${(props) => props.theme.colors.text.danger};
-  }
-
   .toast-body {
-    flex: 1;
     padding: 12px 14px;
   }
 

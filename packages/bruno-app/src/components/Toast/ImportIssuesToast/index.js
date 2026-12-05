@@ -97,7 +97,6 @@ const ImportIssuesToastContent = ({ t, issues, summary }) => {
         transform: t.visible ? 'translateX(0)' : 'translateX(100%)'
       }}
     >
-      <div className="toast-accent" />
       <div className="toast-body">
         <button
           type="button"
